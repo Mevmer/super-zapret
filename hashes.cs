@@ -1,0 +1,17 @@
+static class Files { public static string[] entries={
+@"fast.txt|8e98f01f8a6703aa1ad6e32830f1f7038acafdd9528685f241ff6587b90a5488",
+@"reserve.txt|525403243099a67d8537071221e9be94b771ec653d952c7ed402f51124246f6f",
+@"bin\cygwin1.dll|103104a52e5293ce418944725df19e2bf81ad9269b9a120d71d39028e821499b",
+@"bin\quic_initial_www_google_com.bin|f4589c57749f956bb30538197a521d7005f8b0a8723b4707e72405e51ddac50a",
+@"bin\tls_clienthello_4pda_to.bin|eefeaf09dde8d69b1f176212541f63c68b314a33a335eced99a8a29f17254da8",
+@"bin\tls_clienthello_max_ru.bin|e4a94cec50b3c048eb988a513ee28191e4d7544dd5f98a9bf94f37ee02d2568e",
+@"bin\tls_clienthello_www_google_com.bin|936c2bee4cfb80aa3c426b2dcbcc834b3fbcd1adb17172959dc569c73a14275c",
+@"bin\WinDivert.dll|c1e060ee19444a259b2162f8af0f3fe8c4428a1c6f694dce20de194ac8d7d9a2",
+@"bin\WinDivert64.sys|8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2",
+@"bin\winws.exe|31d68a175abebab19f7f39bf6d0845ec5c18ab653eeeea6ee830b22d799b7e55",
+@"lists\ipset-exclude.txt|e3e0219a941788c693e1e819d1ca0c2721db5e1f2e198aec612c3cb4255cb583",
+@"lists\list-exclude.txt|a6ef32d7099aeb718fb6591f15acf208f2fbe23973bfe8c29dd5786030888859",
+@"lists\list-general.txt|c24b6caaee8979d1eccd1b7fc57bcdfdc1644a2ec8014cd7ebe10a93bfbdf177",
+@"lists\list-google.txt|36ec86bbe19b9e5815d807d6b25dffd01bdf69e9cf6c05d7cf60cd7c9bf036d8",
+@"lists\telegram.txt|15736308a2caba273cbe3c5859b2a384e0baadcfa57d7e92b3f9ec1532a03a90",
+};}
