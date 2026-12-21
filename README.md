@@ -1,15 +1,22 @@
 # super-zapret
 
-Приложение для Windows x64 на базе [zapret](https://github.com/bol-van/zapret). Подбирает сетевые правила для Spotify, Telegram, Discord, YouTube и Roblox.
+**[Скачать для Windows x64](https://github.com/Mevmer/super-zapret/releases/latest/download/super-zapret.zip)**
+
+1. Распакуй ZIP целиком.
+2. Запусти `super-zapret.exe` и нажми **Включить**.
+3. Подтверди запрос Windows.
+
+Всё нужное уже в архиве. Для обновления закрой приложение и распакуй новую версию в отдельную папку.
 
 ![Окно приложения](preview.png)
 
-## Сборка
+Режим «Авто» подбирает правила для Spotify, Telegram, Discord, YouTube и Roblox. Если сайт отвечает, а приложение не работает, попробуй «Резервный».
 
-1. Установи .NET Framework 4.8 и запусти `build.cmd`.
-2. Помести рядом с EXE папку `bin` с winws, WinDivert и файлами профилей. Имена и SHA-256 указаны в [hashes.cs](hashes.cs). Бинарные файлы в репозиторий не входят.
-3. Открой `super-zapret.exe`, выбери режим и нажми «Включить».
+<details>
+<summary>Сборка из исходников</summary>
 
-В режиме «Авто» приложение проверяет по два HTTPS-адреса раз в минуту. При повторном сбое пробует другой профиль. Ответы сайтов не гарантируют работу музыки, звонков и игр.
+Запусти `build.cmd` на Windows x64 с .NET Framework 4.8. Скопируй папку `bin` из [релиза 1.9.2](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/1.9.2) рядом с EXE. Контрольные суммы указаны в `hashes.cs`.
 
-Профили основаны на zapret-roblox 1.9.2. [Сети Telegram](https://core.telegram.org/resources/cidr.txt) · [WinDivert](https://reqrypt.org/windivert.html)
+[Компоненты и лицензии](THIRD-PARTY.txt) · [Сети Telegram](https://core.telegram.org/resources/cidr.txt)
+
+</details>
